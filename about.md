@@ -128,6 +128,11 @@ Thesis: <emph>Comparison and Fine-grained Analysis of Sequence Encoders for Natu
   </ul>
 </details>
 
+## Conference & Workshop Organization
+
+- **Co-organizer, [BOLD AI: Beyond the Orthodox Learning & Design of AI](https://bold-ai-workshop.github.io/)** — Workshop on brain-, body-, and physics-inspired machine learning, in preparation for 2027.
+- **Co-organizer, [CCN 2026 GAC: Representations or Transformations: What Should Models of Neural Population Activity Explain?](https://sites.google.com/ccneuro.org/gac2020/gacs-by-year/2026-gacs/2026-3)** — Kickoff workshop at the Conference on Cognitive Computational Neuroscience, August 4, 2026.
+
 ## Teaching
 *I maintain the guiding principle that the measure of a scientist is based not on their own accomplishments, but on those of their students.* I am therefore incredibly grateful to have had the opportunity to design and teach my own course at Harvard College, and simultaneously mentor nearly a dozen students throughout their undergraduate and graduate careers. Through this experience I have developed a teaching philosophy which naturally mirrors my research style as an independent investigator. Specifically, as a scientist, my research lies at the intersection of theory and experiment, guided by physical intuition and curiosity. As a teacher and advisor, I strive to guide students in an analogous manner ---  blending formal analysis with interactive experiment, emphasizing a link between intuition and mathematical formalism, and inspiring scientific curiosity for self-motivated exploration.
 

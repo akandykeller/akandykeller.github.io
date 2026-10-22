@@ -7,6 +7,8 @@ permalink: /talks/
 <!-- Talk titles link to recordings when available. -->
 
 ## 2026
+- **[PRISM Reading Club — Panel Discussion](https://kempnerinstitute.harvard.edu/events/prism-reading-club-2/2026-05-05/)** — *(Harvard, USA)*{:.talk-loc}
+  *Panelist on interpretability in AI and neuroscience, Kempner Institute.*{:.talk-title}
 - **[International Conference on the Mathematics of Neuroscience and AI (neuroMONSTER)](https://www.neuromonster.org)** - *(Rome, IT)*{:.talk-loc}
   *The Role of Spacetime Symmetries in Neural Networks*{:.talk-title}
 - **[Simons Foundation, Junior Theoretical Neuroscientists Workshop](https://www.simonsfoundation.org/event/jrworkshop2026/)** - *(New York, USA)*{:.talk-loc}
