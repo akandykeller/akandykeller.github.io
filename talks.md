@@ -7,8 +7,6 @@ permalink: /talks/
 <!-- Talk titles link to recordings when available. -->
 
 ## 2026
-- **[PRISM Reading Club — Panel Discussion](https://kempnerinstitute.harvard.edu/events/prism-reading-club-2/2026-05-05/)** — *(Harvard, USA)*{:.talk-loc}
-  *Panelist on interpretability in AI and neuroscience, Kempner Institute.*{:.talk-title}
 - **[International Conference on the Mathematics of Neuroscience and AI (neuroMONSTER)](https://www.neuromonster.org)** - *(Rome, IT)*{:.talk-loc}
   *The Role of Spacetime Symmetries in Neural Networks*{:.talk-title}
 - **[Simons Foundation, Junior Theoretical Neuroscientists Workshop](https://www.simonsfoundation.org/event/jrworkshop2026/)** - *(New York, USA)*{:.talk-loc}
@@ -25,6 +23,8 @@ permalink: /talks/
   *Flow Equivariance:  Enforcing Time-Parameterized Symmetries in Sequence Models*{:.talk-title}
 - **Guest Lecture: [Applied Math 231, Decision Theory @ Harvard](https://qrd.college.harvard.edu/directory/apmth-231-decision-theory/)** — *(Harvard, USA)*{:.talk-loc}  
   *Investigating the Blurred Lines between RNNs and Physical Dynamical Systems*{:.talk-title}
+- **[PRISM Reading Club — Panel Discussion](https://kempnerinstitute.harvard.edu/events/prism-reading-club-2/2026-05-05/)** — *(Harvard, USA)*{:.talk-loc}
+  *Panelist on interpretability in AI and neuroscience, Kempner Institute.*{:.talk-title}
 
 ## 2025
 - **NeurIPS Panel Discussion (NeuReps Workshop)** - *(San Diego, CA)*{:.talk-loc}
