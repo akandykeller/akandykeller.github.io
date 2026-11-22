@@ -7,8 +7,8 @@ comments: true
 
 venue: "AISTATS '26"
 award: ""
-citation: "E. L. Byrnes Finn, B. Wang, <strong>T. A. Keller</strong>, and D. E. Ba (2026). <i>Where the Score Lives: A Wavelet View of Diffusion</i>. In: Proceedings of the 29th International Conference on Artificial Intelligence and Statistics (AISTATS). Also accepted at SPIGM Workshop @ NeurIPS 2025."
-paper_url: "https://openreview.net/forum?id=fmlzopxjxq"
+citation: "E. L. B. Finn, B. Wang, <strong>T. A. Keller</strong>, and D. E. Ba (2026). <i>Where the Score Lives: A Wavelet View of Diffusion</i>. Proceedings of the 29th International Conference on Artificial Intelligence and Statistics, PMLR 300, 2395–2403. Also presented at the NeurIPS 2025 SPIGM Workshop."
+paper_url: "https://proceedings.mlr.press/v300/finn26a.html"
 ---
 ![Where the Score Lives](/assets/img/research/wavelet-score/teaser.png){:.lead width="500" height="320" loading="lazy"}
 We give an analytically solvable **wavelet-basis** parameterization of diffusion scores in terms of **data moments**, offering an architecture-agnostic view of what matters for denoising.
@@ -19,7 +19,7 @@ Diffusion models have had remarkable success over the last decade in generating 
 Emma Lucia Byrnes Finn, Binxu Wang, **T. Anderson Keller**, Demba E. Ba
 {:.note title="Authors"}
 
-*Accepted in Proceedings of [AISTATS '26](https://virtual.aistats.org/Conferences/2026)*\\
+[AISTATS 2026 proceedings](https://proceedings.mlr.press/v300/finn26a.html)\\
 *Also Accepted at [SPIGM Workshop @ NeurIPS 2025](https://neurips.cc/virtual/2025/workshop/109570)* \\
 *Paper:* <https://openreview.net/forum?id=fmlzopxjxq>
 {:.note title="Full Paper"}

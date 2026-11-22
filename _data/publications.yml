@@ -1,10 +1,10 @@
-- title: "A Unifying View of Attention Sinks: Two Algorithms, Two Solutions"
-  authors: "L. Fesser, T. Fel, M. Jacobs, <strong>T. A. Keller</strong>, and S. M. Kakade"
+- title: "A Unifying View of Attention Sinks: From Mechanisms to Architectural Interventions"
+  authors: "L. Fesser*, M. Jacobs*, T. Fel*, <strong>T. A. Keller</strong>, and S. Kakade"
   year: 2026
-  venue: "ICML '26"
-  award: "Under review"
-  status: "Conference submission"
-  date: 2025-12-01
-  insert_after_title: "How Neural is a Neural Foundation Model?"
-  url: ""
-  citation: "L. Fesser, T. Fel, M. Jacobs, <strong>T. A. Keller</strong>, and S. M. Kakade (2026). <i>A Unifying View of Attention Sinks: Two Algorithms, Two Solutions</i>. In: International Conference on Machine Learning (ICML). Under review."
+  venue: "arXiv '26"
+  award: "Preprint"
+  status: "Preprint"
+  date: 2026-06-06
+  insert_after_title: "How ‘Neural’ is a Neural Foundation Model?"
+  url: "https://arxiv.org/abs/2606.08105"
+  citation: "L. Fesser*, M. Jacobs*, T. Fel*, <strong>T. A. Keller</strong>, and S. Kakade (2026). <i>A Unifying View of Attention Sinks: From Mechanisms to Architectural Interventions</i>. arXiv:2606.08105. *Equal contribution."

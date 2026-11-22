@@ -5,7 +5,7 @@ title: Modeling Category-Selective Cortical Regions with Topographic VAEs
 sitemap: false
 comments: true
 
-venue: "SVRHM '22"
+venue: "SVRHM '21"
 citation: "<strong>T. A. Keller</strong>, Q. Gao, and M. Welling (2021). <i>Modeling Category-Selective Cortical Regions with Topographic Variational Autoencoders</i>. In: Shared Visual Representations in Humans and Machines (SVRHM) Workshop @ NeurIPS. <strong>Best Paper Award</strong>."
 paper_url: "https://openreview.net/forum?id=yGRq_lW54bI"
 award: "<strong>Best Paper</strong>"

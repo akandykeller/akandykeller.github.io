@@ -8,7 +8,7 @@ comments: true
 venue: "NeurIPS '25"
 award: ""
 citation: "Y. Song, <strong>T. A. Keller</strong>, S. Brodjian, T. Miyato, Y. Yue, P. Perona, and M. Welling (2025). <i>Kuramoto Orientation Diffusion Models</i>. In: Advances in Neural Information Processing Systems (NeurIPS)."
-paper_url: "https://arxiv.org/abs/2509.15328"
+paper_url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/062649fadaed89b5bcdc74359db8a35b-Abstract-Conference.html"
 
 research_group: "Modeling Spatiotemporal Neural Dynamics"
 ---
@@ -21,7 +21,7 @@ Orientation-rich images, such as fingerprints and textures, often exhibit cohere
 Yue Song, **T. Anderson Keller**, Sevan Brodjian, Takeru Miyato, Yisong Yue, Pietro Perona, Max Welling
 {:.note title="Authors"}
 
-*Accepted at [NeurIPS 2025](https://neurips.cc/virtual/2025/index.html) (Poster)* \\
+*Accepted at [NeurIPS 2025](https://proceedings.neurips.cc/paper_files/paper/2025/hash/062649fadaed89b5bcdc74359db8a35b-Abstract-Conference.html) (Poster)* \\
 *Paper:* <https://arxiv.org/abs/2509.15328> \\
 *OpenReview:* <https://openreview.net/forum?id=dxK2QgEKvz>
 {:.note title="Full Paper"}

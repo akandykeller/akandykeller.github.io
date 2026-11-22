@@ -7,10 +7,13 @@ permalink: /talks/
 <!-- Talk titles link to recordings when available. -->
 
 ## 2026
+
+- **[Carnegie Mellon University, BrAIn Seminar](https://csd.cmu.edu/calendar/2026-11-19/brain-seminar-t-anderson-keller)** — *(Pittsburgh, PA · November 19)*{:.talk-loc}<br>
+  [Dynamics and Symmetry in Brains and Machines **(watch recording, 67 min)**]({{ '/assets/video/cmu-brain-2026.mp4' | relative_url }}){:.talk-title.no-push-state}
 - **[International Conference on the Mathematics of Neuroscience and AI (neuroMONSTER)](https://www.neuromonster.org)** - *(Rome, IT)*{:.talk-loc}
   *The Role of Spacetime Symmetries in Neural Networks*{:.talk-title}
-- **[Simons Foundation, Junior Theoretical Neuroscientists Workshop](https://www.simonsfoundation.org/event/jrworkshop2026/)** - *(New York, USA)*{:.talk-loc}
-  *Flow Equivariance in Recurrent Neural Networks*
+- **[Simons Foundation, Junior Theoretical Neuroscientists Workshop](https://www.simonsfoundation.org/event/jrworkshop2026/)** - *(New York, USA)*{:.talk-loc}<br>
+  *Flow Equivariance in Recurrent Neural Networks*{:.talk-title}
 - **[International Conference on Mathematical Neuroscience, Minisymposium](https://www.crmath.ca/en/activities/#/type/activity/id/4076)** - *(Montreal, CA)*{:.talk-loc}
   *A Spatiotemporal Perspective on Motion and Memory*{:.talk-title}
 - **[Telluride Neuromorphic AI Workshop](https://sites.google.com/view/telluride-2026/home)** - *(Telluride, USA)*{:.talk-loc}
@@ -25,6 +28,7 @@ permalink: /talks/
   *Investigating the Blurred Lines between RNNs and Physical Dynamical Systems*{:.talk-title}
 - **[PRISM Reading Club — Panel Discussion](https://kempnerinstitute.harvard.edu/events/prism-reading-club-2/2026-05-05/)** — *(Harvard, USA)*{:.talk-loc}
   *Panelist on interpretability in AI and neuroscience, Kempner Institute.*{:.talk-title}
+{:.talks-list}
 
 ## 2025
 - **NeurIPS Panel Discussion (NeuReps Workshop)** - *(San Diego, CA)*{:.talk-loc}

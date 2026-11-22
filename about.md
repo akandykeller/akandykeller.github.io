@@ -17,10 +17,10 @@ redirect_from:
 
 **Find [my full C.V. here](/assets/img/about_me/cv.pdf) and [my publication list on Google Scholar](https://scholar.google.com/citations?user=Tb86kC0AAAAJ).**
 
-My name is Thomas Anderson (“Andy”) Keller. I study how biological and artificial neural systems build representations that enable efficienct learning and strong generalization in the complex and messy real world. In particular, I am interested in the transformations that happen all around us, all the time -- when objects move, viewpoints shift, and context drifts over time, how do we continue to act reliably? 
+My name is Thomas Anderson (“Andy”) Keller. I am a **CSHL-Simons Fellow** at [Cold Spring Harbor Laboratory](https://www.cshl.edu/). I study how biological and artificial neural systems build representations that enable efficient learning and strong generalization in the complex and messy real world. In particular, I am interested in the transformations that happen all around us, all the time. When objects move, viewpoints shift, and context drifts over time, how do we continue to act reliably?
 <!-- My work sits at the intersection of neuroscience and machine learning, and I describe my research agenda as **Geometric NeuroAI**, using symmetry, dynamics, and physically grounded inductive biases to understand neural computation and to design models that generalize more predictably.   -->
 
-I completed my [Ph.D. at the University of Amsterdam](http://amlab.science.uva.nl) under the supervision of [Max Welling](http://amlab.science.uva.nl/people/MaxWelling/), where I became fascinated with how the brain’s physical organization might shape computation. My work at the [Kempner Institute](https://kempnerinstitute.harvard.edu/) continues along this trajectory: using symmetry, geometry, and spatiotemporal dynamics as a shared language between modern AI and neuroscience.
+I completed my [Ph.D. at the University of Amsterdam](http://amlab.science.uva.nl) under the supervision of [Max Welling](http://amlab.science.uva.nl/people/MaxWelling/), where I became fascinated with how the brain’s physical organization might shape computation. Before joining CSHL, I was a research fellow at Harvard’s [Kempner Institute](https://kempnerinstitute.harvard.edu/), where I studied symmetry, geometry, and spatiotemporal dynamics as a shared language between modern AI and neuroscience.
 
 <!-- 
 My first name is Thomas, but most people call me by my middle name — Andy. I’m currently a [Research Fellow at the Kempner Institute at Harvard University](https://kempnerinstitute.harvard.edu/people/our-people/t-anderson-keller/). My research agenda, which I describe as **Geometric NeuroAI**, investigates biological neural computation through symmetry, dynamics, and physically grounded inductive biases.
@@ -53,15 +53,21 @@ My first name is Thomas, but most people call me by my middle name -- Andy. I'm 
 My background is in machine learning and computer science, having pursued undergraduate and masters degrees at Caltech and UCSD respectively, then working on deep learning research at Intel Nervana. Most recently, I completed my PhD at the University of Amsterdam under the supervision of Max Welling, where I became fascinated with the brain and how its physical organization might play a role in computation. Simultaneously, I got excited by the question of how abstract computational systems might represent the complex, ever-changing world in structured ways. As a result, my studies naturally gravitated towards the intersection of these two ideas, largely by building new deep neural network models to test long-standing hypotheses from neuroscience relating structure to function. Ultimately, my work at the Kempner Institute is a direct continuation of these ideas, with the ultimate goal of developing the next generation of artificial neural networks to help us understand the brain in new and meaningful ways.
  -->
 
-## Education (click <img src="/assets/img/about_me/triangle.jpg" width="20"/> to expand)
+## Academic appointments and education
 <details>
-  <summary markdown="span"> **Kempner Research Fellow** *(2023 - Now)* Harvard University, Kempner Institute   </summary>
+  <summary markdown="span"> **CSHL-Simons Fellow** *(November 2026 – present)* Cold Spring Harbor Laboratory </summary>
+
+  Independent research in neuroscience and machine learning through the <a href="https://www.cshl.edu/research/cshl-fellows-program/">CSHL Fellows Program</a>.
+</details>
+
+<details>
+  <summary markdown="span"> **Kempner Research Fellow** *(2023 – 2026)* Harvard University, Kempner Institute </summary>
 
   Independent. 
 
   <ul>
-    <li> In 2 years: published 9 conference papers (4 more under review), 1 book, and 4 conference abstracts. </li>
-    <li> Closely mentored 2 Ph.D. students, serving as last author on three major conference pubications. Mentored one undergraduate to recieve a Rhodes Scholarship. </li>
+    <li> In my first two years, I published 9 conference papers, 1 book, and 4 conference abstracts. </li>
+    <li> Closely mentored 2 Ph.D. students, serving as last author on three major conference publications. Mentored an undergraduate who received a Rhodes Scholarship. </li>
     <li> Designed and taught an undergraduate course on "The Neuroscience of Artificial Neural Networks" </li>
   </ul>
 </details>
@@ -89,9 +95,8 @@ Thesis: <emph>Comparison and Fine-grained Analysis of Sequence Encoders for Natu
 <details>
   <summary markdown="span">  **Apple Machine Learning Research** (Summer 2022)  </summary>
   <ul>
-    <li>Developed <a href="/research/_posts/2022-10-06-hssl.md">”Homomorphic Self-Supervised Learning”</a>, a framework which subsumes data augmentation in self-supervised learning through structured equivariant representations.</li>
-    <li> Published NeurIPS 2022 Self-Supervised Learninng Workshop paper based on work, full AISTATS paper still under review.  </li>
-    <li> Additional work from collaboration in submission at ICML 2023 </li>
+    <li>Developed <a href="{% post_url /research/2023-10-27-hssl %}">Homomorphic Self-Supervised Learning</a>, a framework for learning structured equivariant representations. We presented this work at the NeurIPS 2022 Self-Supervised Learning Workshop and published the full paper in TMLR in 2023.</li>
+    <li>Our collaboration also produced <a href="{% post_url /research/2023-07-28-duet-ssl %}">DUET</a>, published at ICML 2023.</li>
   </ul>
 </details>
 
@@ -142,8 +147,8 @@ Thesis: <emph>Comparison and Fine-grained Analysis of Sequence Encoders for Natu
 
 ### Advising
 - **Emma Finn** (Undergraduate, Harvard): Recipient of the [**Rhodes Scholarship '26**](https://www.rhodeshouse.ox.ac.uk/scholar-community/rhodes-scholar-bios/rhodes-scholars-class-of-2026/emma-finn/) and two Kempner Undergraduate Research Fellowships.
-- **Mozes Jacobs** (Ph.D. Candidate, Harvard): Work resulted in a [CCN '25 Oral presentation](/research/2025-08-15-waves-integrate) and [ICLR '25 submission](/research/2025-12-02-raptor).
-- **Hansen Lillemark** (Ph.D. Candidate, UCSD): Daily supervisor for summer research visit; work resulted in [ICLR '25 submission](/research/2025-12-09-flowm) and NeurIPS '25 workshop acceptances.
+- **Mozes Jacobs** (Ph.D. Candidate, Harvard): Our work led to an [oral presentation at CCN 2025]({% post_url /research/2025-08-15-waves-integrate %}) and a [paper at ICLR 2026]({% post_url /research/2025-12-02-raptor %}).
+- **Hansen Lillemark** (Ph.D. Candidate, UCSD): I supervised his summer research visit. Our [Flow Equivariant World Models paper]({% post_url /research/2025-12-09-flowm %}) appeared at ICML 2026 following NeurIPS 2025 workshop acceptances.
 - **Qinghe Gao** (Master's Candidate, UvA): Master's thesis supervision resulting in **Best Paper Award** at NeurIPS '21 SVRHM workshop: [Modeling the Observed Domain-Specificity in the Visual Cortex using Topographic Variational Autoencoders](https://arxiv.org/abs/2110.13911). Now [PhD at TU Delft](https://www.tudelft.nl/en/faculty-of-applied-sciences/about-faculty/departments/chemical-engineering/about-the-department/process-systems-engineering/people/qinghe-gao). 
 - **Sid Bharthulwar** (Undergraduate, Harvard):  Senior Thesis published at [NeurReps Workshop](/research/2025-12-03-diffusion-generalization/). Now quant at [Jump Trading](https://www.jumptrading.com).
 - **Samarth Bhargav** (Master's Candidate, UvA): Master's thesis supervision on 'Geometric Priors for Disentangling Representations. Now [Postdoc in the Information Retrieval Lab, University of Amsterdam](https://scholar.google.com/citations?user=fDaZZZ4AAAAJ&hl=en).

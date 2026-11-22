@@ -8,12 +8,12 @@ comments: true
 venue: "COSYNE '25"
 award: "Abstract"
 citation: "<strong>T. A. Keller</strong> (2025). <i>Nu-Wave State Space Models: Traveling Waves as a Biologically Plausible Context</i>. In: Science Communications Worldwide. doi: 10.57736/b30b-8eed."
-paper_url: "https://www.world-wide.org/cosyne-25/nu-wave-state-space-models-traveling-3803805f"
+paper_url: "https://world-wide.org/conf/cosyne-25/nu-wave-state-space-models-traveling-3803805f"
 
 research_group: "Modeling Spatiotemporal Neural Dynamics"
 ---
 ![Nu Wave](/assets/img/research/nuwave/Overview.png){:.lead width="800" height="400" loading="lazy"}
-Visualization of traveling waves found in the original Mamba architecture (left) and the variable velocity traveling waves we introduce in the Nu-Wave Mamba model (left). We see the variable velocity model learns exponentially faster and reaches lower error than the original counterpart.
+Visualization of traveling waves found in the original Mamba architecture (left) and the variable velocity traveling waves we introduce in the Nu-Wave Mamba model (right). We see the variable velocity model learns exponentially faster and reaches lower error than the original counterpart.
 {:.figcaption}
 
 State Space Models (SSMs) such as Mamba, Griffin, and xLSTM have recently approached the language modeling performance of Transformer architectures such as GPT and Llama. Interestingly, these models all share a common peculiar core component of their 'block' structure -- a specific small convolutional kernel applied over the time dimension. In this blog post, we will aim to answer the question: Why is this particular architectural motif conserved across so many state of the art models? To do so, we will revisit the origin of this convolutional layer, tracing it back to one of the first SSM blocks built specifically for language, the Hungry Hungry Hippos (H3) block. We will aim to return emphasis to the original interpretation of this layer as a 'Shift-SSM', and highlight how the reformulation as a convolutional layer obscures its underlying computational purpose while simultaneously harmfully restricting the possible parameterizations of the model. As a means to better understand the fundamental role of this now widely adopted layer, we will show how the Shift-SSM is related to a recent class of recurrent neural networks which aim to introduce 'traveling waves' of activity in their hidden state as a form of memory. We will provide a true 'Shift-SSM' implementation of Mamba, allowing for the visualization of these waves and experimentation with a full parameterization. Ultimately, we present this post as a helpful guide on the purpose and origin of the now widely adopted convolutional layer in modern SSMs, hoping to reveal a path to improvements of such models.

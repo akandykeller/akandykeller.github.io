@@ -7,7 +7,7 @@ research_group: "Spatiotemporal Dynamics"
 
 venue: "Nat. Comms."
 award: "Under Review"
-citation: "<strong>T. A. Keller</strong>, L. Muller, T. J. Sejnowski, and M. Welling (2026). <i>A Spacetime Perspective on Dynamical Computation in Neural Information Processing Systems</i>. arXiv: 2409.13669 [q-bio.NC]."
+citation: "<strong>T. A. Keller</strong>, L. Muller, T. J. Sejnowski, and M. Welling (2026). <i>A Spatiotemporal Perspective on Dynamical Computation in Neural Information Processing Systems</i>. arXiv:2409.13669 [q-bio.NC]."
 paper_url: "https://arxiv.org/abs/2409.13669"
 research_group: "Time-Parameterized Symmetries"
 ---
