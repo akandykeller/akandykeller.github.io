@@ -93,7 +93,7 @@ Thesis: <emph>Comparison and Fine-grained Analysis of Sequence Encoders for Natu
 
 ## Experience
 <details>
-  <summary markdown="span"> **CuspAI** (2026) </summary>
+  <summary markdown="span"> **CuspAI Consultant, full time** (Summer 2026) </summary>
   <p>Consulting.</p>
 </details>
 
