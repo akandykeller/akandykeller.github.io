@@ -13,11 +13,14 @@ research_group: "Time-Parameterized Symmetries"
 When a digit changes direction, transporting memory by its current velocity keeps earlier observations aligned with the digit.
 {:.figcaption}
 
-A convolutional LSTM stores its memory on a fixed grid. When an object moves, the model must learn how to reconnect its new position with what it saw earlier. Our motion equivariant LSTM estimates the motion between frames and transports its memory before each update. The transport can change at every step, extending flow equivariance from constant velocities to time-dependent motions. We test the model on future-frame prediction, recognizing digits defined by motion, and action recognition under camera shake. It improves on matched-size convolutional and flow equivariant baselines and generalizes to motions and prediction horizons absent from training.
-{:.note title="Summary"}
+Objects move, cameras pan, and weather drifts with the wind: much of what changes in sequential data is motion. Motion changes where things are, not what they are, and is therefore a symmetry of the data. Yet standard recurrent networks are not equivariant to it: their memory stays put while the input moves on. Flow equivariant recurrent networks first brought this symmetry into sequence models, for motions of constant velocity, or flows, by enumerating a bank of velocities. We extend this idea in three directions: from simple recurrent networks to convolutional LSTMs, from flows to motions whose velocity changes in time, and from enumerating velocities to estimating them. Treating a sequence as a field over time, we show that motion becomes a gauge symmetry: a global symmetry made local in time. Built on this view, our motion equivariant convolutional LSTM (MELSTM) uses its velocity model as the gauge field and is provably equivariant to every motion. Across future-frame prediction, classification of digits visible only through their motion, and action recognition under camera shake, MELSTM outperforms a convolutional LSTM and its flow equivariant counterpart with the same number of parameters: it is more accurate, generalizes to longer horizons and to unseen motions, and carries a fraction of the flow equivariant model’s state.
+{:.note title="Abstract"}
 
 Vahid Hosseinzadeh, **T. Anderson Keller**, and Michael Puthawala
 {:.note title="Authors"}
 
 [Read the preprint on arXiv](https://arxiv.org/abs/2610.28771)
 {:.note title="Full Paper"}
+
+[MELSTM on GitHub](https://github.com/VahidHosseinzadeh/MELSTM)
+{:.note title="Code"}

@@ -93,6 +93,11 @@ Thesis: <emph>Comparison and Fine-grained Analysis of Sequence Encoders for Natu
 
 ## Experience
 <details>
+  <summary markdown="span"> **CuspAI** (2026) </summary>
+  <p>Consulting.</p>
+</details>
+
+<details>
   <summary markdown="span">  **Apple Machine Learning Research** (Summer 2022)  </summary>
   <ul>
     <li>Developed <a href="{% post_url /research/2023-10-27-hssl %}">Homomorphic Self-Supervised Learning</a>, a framework for learning structured equivariant representations. We presented this work at the NeurIPS 2022 Self-Supervised Learning Workshop and published the full paper in TMLR in 2023.</li>

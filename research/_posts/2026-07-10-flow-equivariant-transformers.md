@@ -13,14 +13,15 @@ research_group: "Time-Parameterized Symmetries"
 Self-attention combines features from different times. For a moving peak, those features arrive at different positions, so changing the velocity changes the output shape.
 {:.figcaption}
 
-How should a transformer's prediction change when the same scene is viewed from a moving frame? We build attention that aligns tokens in a common moving frame before combining them. This gives the model an exact relation between predictions at different velocities and lets it generalize to velocities it never saw in training. The extended vision-transformer manuscript applies the construction to patch-based inputs and evaluates both visual motion and physical fields governed by partial differential equations.
-{:.note title="Summary"}
+Many sequences exhibit a geometric ‘flow’ structure that both relates time steps within the sequence via a time-parameterized Lie-group action, and relates sequences to one another via the Lie algebra of the underlying flow. In this work, we illustrate how Transformers do not inherently respect this type of flow structure, causing otherwise related sequences to be processed as unrelated inputs, i.e., the same sequence viewed from different moving reference frames may be seen entirely differently. We then introduce a provably Flow Equivariant Transformer and demonstrate empirically that it achieves the generalization benefits expected of geometric inductive biases.
+{:.note title="Abstract"}
 
 Ibrahim Khaliliya and **T. Anderson Keller**
 {:.note title="Authors"}
 
-[Flow Equivariant Transformers](https://openreview.net/forum?id=lXTPf5HDHy) · [ICML 2026 Workshop on Weight-Space Symmetries](https://www.weightsymmetry.com/)
-{:.note title="Workshop Paper"}
+[Flow Equivariant Transformers](https://openreview.net/forum?id=lXTPf5HDHy) · Accepted at the [ICML 2026 Workshop on Weight-Space Symmetries](https://www.weightsymmetry.com/)<br>
+[Flow Equivariant Vision Transformer](https://openreview.net/forum?id=H3tGeoIeXY) · Under review at ICLR 2027
+{:.note title="Full Paper"}
 
-[Flow Equivariant Vision Transformer on OpenReview](https://openreview.net/forum?id=H3tGeoIeXY) · Submitted to ICLR 2027
-{:.note title="Extended Manuscript"}
+[Download the code from the ICLR submission’s supplementary material (ZIP)](https://openreview.net/attachment?id=H3tGeoIeXY&name=supplementary_material)
+{:.note title="Code"}
