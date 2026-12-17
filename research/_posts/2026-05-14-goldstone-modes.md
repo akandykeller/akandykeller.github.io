@@ -5,6 +5,7 @@ sitemap: false
 comments: true
 venue: "ICLR '27"
 publication_year: 2027
+publication_order: 1
 citation: "N. Iqbal*, <strong>T. A. Keller*</strong>, Y. Song, T. Miyato, and M. Welling (2027). <i>Spontaneous symmetry breaking and Goldstone modes for deep information propagation</i>. Accepted at ICLR 2027."
 paper_url: "https://arxiv.org/abs/2605.14685"
 research_group: "Modeling Spatiotemporal Neural Dynamics"
