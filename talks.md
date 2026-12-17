@@ -8,8 +8,10 @@ permalink: /talks/
 
 ## 2026
 
+- **Astera Neuro Journal Club, Astera Institute** — *(Emeryville, CA · December 1)*{:.talk-loc}<br>
+  *Symmetry and Dynamics in Brains and Machines*{:.talk-title}
 - **[Carnegie Mellon University, BrAIn Seminar](https://csd.cmu.edu/calendar/2026-11-19/brain-seminar-t-anderson-keller)** — *(Pittsburgh, PA · November 19)*{:.talk-loc}<br>
-  [Dynamics and Symmetry in Brains and Machines **(watch recording, 67 min)**]({{ '/assets/video/cmu-brain-2026.mp4' | relative_url }}){:.talk-title.no-push-state}
+  [Symmetry and Dynamics in Brains and Machines **(watch recording, 67 min)**]({{ '/assets/video/cmu-brain-2026.mp4' | relative_url }}){:.talk-title.no-push-state}
 - **[International Conference on the Mathematics of Neuroscience and AI (neuroMONSTER)](https://www.neuromonster.org)** - *(Rome, IT)*{:.talk-loc}
   *The Role of Spacetime Symmetries in Neural Networks*{:.talk-title}
 - **[Simons Foundation, Junior Theoretical Neuroscientists Workshop](https://www.simonsfoundation.org/event/jrworkshop2026/)** - *(New York, USA)*{:.talk-loc}<br>

@@ -140,7 +140,7 @@ Thesis: <emph>Comparison and Fine-grained Analysis of Sequence Encoders for Natu
 
 ## Conference & Workshop Organization
 
-- **Co-organizer, [BOLD AI: Beyond the Orthodox Learning & Design of AI](https://bold-ai-workshop.github.io/)** — Workshop on brain-, body-, and physics-inspired machine learning, in preparation for 2027.
+- **Co-organizer, [BOLD AI: Beyond the Orthodox Learning & Design of AI](https://bold-ai-workshop.github.io/)** — Workshop on BOLD ideas in machine learning, inspired by physics and biology, accepted at ICLR 2027.
 - **Co-organizer, [CCN 2026 GAC: Representations or Transformations: What Should Models of Neural Population Activity Explain?](https://sites.google.com/ccneuro.org/gac2020/gacs-by-year/2026-gacs/2026-3)** — Kickoff workshop at the Conference on Cognitive Computational Neuroscience, August 4, 2026.
 - **Topic-area co-organizer, [Telluride Neuromorphic AI Workshop — SYNC26: Spatiotemporal Dynamics in Neural Computation](https://sites.google.com/view/telluride-2026/topic-areas/sync26-spatiotemporal-dynamics-in-neural-computation)** — Telluride, Colorado, June 28–July 17, 2026.
 
