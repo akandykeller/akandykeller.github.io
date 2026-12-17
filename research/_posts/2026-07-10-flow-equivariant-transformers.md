@@ -20,8 +20,8 @@ Ibrahim Khaliliya and **T. Anderson Keller**
 {:.note title="Authors"}
 
 [Flow Equivariant Transformers](https://openreview.net/forum?id=lXTPf5HDHy) · Accepted at the [ICML 2026 Workshop on Weight-Space Symmetries](https://www.weightsymmetry.com/)<br>
-[Flow Equivariant Vision Transformer](https://openreview.net/forum?id=H3tGeoIeXY) · Under review at ICLR 2027
+[Flow Equivariant Vision Transformer](https://openreview.net/forum?id=H3tGeoIeXY) · Extended manuscript
 {:.note title="Full Paper"}
 
-[Download the code from the ICLR submission’s supplementary material (ZIP)](https://openreview.net/attachment?id=H3tGeoIeXY&name=supplementary_material)
+[Download the code from the manuscript’s supplementary material (ZIP)](https://openreview.net/attachment?id=H3tGeoIeXY&name=supplementary_material)
 {:.note title="Code"}

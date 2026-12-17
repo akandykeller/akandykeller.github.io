@@ -4,8 +4,8 @@ title: "Spontaneous symmetry breaking and Goldstone modes for deep information p
 sitemap: false
 comments: true
 venue: "ICLR '27"
-award: "Under review"
-citation: "N. Iqbal*, <strong>T. A. Keller*</strong>, Y. Song, T. Miyato, and M. Welling (2026). <i>Spontaneous symmetry breaking and Goldstone modes for deep information propagation</i>. Under review at ICLR 2027."
+publication_year: 2027
+citation: "N. Iqbal*, <strong>T. A. Keller*</strong>, Y. Song, T. Miyato, and M. Welling (2027). <i>Spontaneous symmetry breaking and Goldstone modes for deep information propagation</i>. Accepted at ICLR 2027."
 paper_url: "https://arxiv.org/abs/2605.14685"
 research_group: "Modeling Spatiotemporal Neural Dynamics"
 ---
@@ -19,7 +19,7 @@ In physical systems, whenever a continuous symmetry is spontaneously broken, the
 Nabil Iqbal\*, **T. Anderson Keller**\*, Yue Song, Takeru Miyato, and Max Welling. \*Equal contribution.
 {:.note title="Authors"}
 
-[Read the manuscript on arXiv](https://arxiv.org/abs/2605.14685) · Under review at ICLR 2027
+[Read the manuscript on arXiv](https://arxiv.org/abs/2605.14685) · Accepted at ICLR 2027
 {:.note title="Full Paper"}
 
 [Code on GitHub](https://github.com/nabiliqbal/ssb-goldstone-deep-info-prop)

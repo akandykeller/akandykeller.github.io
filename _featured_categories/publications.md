@@ -16,6 +16,9 @@ sitemap: false
 <!-- {% endfor %} -->
 
 {% assign pubs = site.categories[page.slug] | where_exp: "p", "p.citation" | sort: "date" | reverse %}
+{% assign forthcoming = pubs | where: "publication_year", 2027 %}
+{% assign remaining = pubs | where_exp: "p", "p.publication_year != 2027" %}
+{% assign pubs = forthcoming | concat: remaining %}
 {% assign extra_pubs = site.data.publications | default: empty %}
 
 <ul class="pub-list">
